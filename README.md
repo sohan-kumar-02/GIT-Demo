@@ -1,3 +1,4 @@
 # GIT-Demo
-This is my GIT Repository
+This is my GIT Repository.
+<br>
 Author - Sohan Kumar
